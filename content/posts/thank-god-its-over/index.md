@@ -26,7 +26,7 @@ So, if you are looking to improve your AI workflow, you are in the wrong place.
 Wow, you are still here? :flushed:
 
 LLMs have significantly improved over the last year.
-Two years ago I was skeptical about AI-driven development.
+Two years ago, I was skeptical about AI-driven development.
 They hallucinated a lot; they produced questionable results.
 Of course, it was possible to achieve something using LLMs.
 But for me, it was often easier to implement a thing myself.
@@ -102,7 +102,7 @@ I am talking about a few weeks.
 I would still need to do research, but today AI searches for information faster and better than I do.
 I only validate findings.
 I would still need to design the architecture, and today AI can point me to common disadvantages at the start.
-I would still need to try a PoC (proof of concept) and AI can land me a PoC in almost no time.
+I would still need to try a PoC (proof of concept), and AI can land me a PoC in almost no time.
 Even more, today I can run a few PoCs, try them all, and pick the best one.
 Not theoretically better, but practically.
 
