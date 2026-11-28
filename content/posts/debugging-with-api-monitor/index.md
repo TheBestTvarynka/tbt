@@ -3,7 +3,7 @@ title = "Debugging with API Monitor"
 date = 2023-07-28
 draft = false
 template = "post.html"
-description = "The [API Monitor](http://www.rohitab.com/apimonitor) speaks for itself. It's a great tool for the system API calls debugging, monitoring, information extraction, exploring. This post shows how to extend API Monitor APIs collection and add your custom one."
+description = "The [API Monitor](http://www.rohitab.com/apimonitor) speaks for itself. This post shows how to extend API Monitor APIs collection and add your custom one."
 
 [taxonomies]
 tags = ["debugging", "rust", "windows"]

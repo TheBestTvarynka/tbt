@@ -3,7 +3,7 @@ title = "Drawing Genealogy Graphs. Part 2: Genealogy Graph Interactivity"
 date = 2026-09-13
 draft = false
 template = "post.html"
-description = "This post describes a set of algorithms implemented inside the [Grafily](https://github.com/TheBestTvarynka/grafily/) plugin for building and dynamically altering genealogy graphs"
+description = "A set of algorithms implemented inside the [Grafily](https://github.com/TheBestTvarynka/grafily/) plugin for building and altering genealogy graphs dynamically."
 
 [taxonomies]
 tags = ["algorithms", "data-structures", "typescript", "drawing-genealogy-graphs-series"]

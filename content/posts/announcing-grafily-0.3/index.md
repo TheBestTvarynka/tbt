@@ -3,7 +3,7 @@ title = "Announcing Grafily v.0.3.0"
 date = 2026-05-31
 draft = false
 template = "post.html"
-description = "Obsidian plugin for rendering pretty family graphs (family trees)"
+description = "Introducing Obsidian plugin for rendering pretty family graphs (family trees)"
 
 [taxonomies]
 tags = ["javascript", "typescript", "project", "react", "algorithms", "data-structures", "obsidian"]
