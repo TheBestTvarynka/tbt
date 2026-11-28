@@ -3,7 +3,7 @@ title = "Thank God it's over"
 date = 2026-11-29
 draft = false
 template = "post.html"
-description = "todo"
+description = "I will talk about AI, what I think about it, my impressions (mostly about the positive sides), and my emotions."
 
 [taxonomies]
 tags = ["ai", "thoughts"]
@@ -11,7 +11,7 @@ tags = ["ai", "thoughts"]
 [extra]
 keywords = "AI"
 toc = true
-# thumbnail = "dgg3-thumbnail.png"
+thumbnail = "thank-god-its-over-thumbnail.png"
 +++
 
 # Disclaimer
