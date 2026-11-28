@@ -3,7 +3,7 @@ title = "Drawing Genealogy Graphs. Part 3: Genealogy Graph Positioning"
 date = 2026-10-13
 draft = false
 template = "post.html"
-description = "This post describes two approaches implemented inside the [Grafily](https://github.com/TheBestTvarynka/grafily/) plugin for positioning genealogy graph nodes"
+description = "Two approaches implemented inside the [Grafily](https://github.com/TheBestTvarynka/grafily/) plugin for positioning genealogy graph nodes."
 
 [taxonomies]
 tags = ["algorithms", "data-structures", "typescript", "drawing-genealogy-graphs-series"]

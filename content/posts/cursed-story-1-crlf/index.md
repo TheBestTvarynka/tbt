@@ -3,7 +3,7 @@ title = "Cursed story #1: CRLF"
 date = 2026-08-06
 draft = false
 template = "post.html"
-description = "A small story about failed attempts to run migrations and what it has to do with CRLF."
+description = "Failed attempts to run migrations and what it has to do with CRLF."
 
 [taxonomies]
 tags = ["cursed-story", "dataans"]
