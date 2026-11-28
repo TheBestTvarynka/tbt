@@ -4,6 +4,20 @@ This Template can also be used as the rendering template for Sections, eg: examp
 #}
 
 {% extends "base.html" %}
+
+{#- Post summary under the title, same fallback order as index.html (no tags/date). #}
+{%- macro post_summary(post) %}
+  {%- if post.summary %}
+    {%- set text = post.summary | markdown(inline=true) %}
+  {%- elif post.description %}
+    {%- set text = post.description | markdown(inline=true) %}
+  {%- elif post.content %}
+    {%- set text = post.content | striptags | truncate(length=150) | markdown(inline=true) %}
+  {%- endif %}
+  {%- if text %}
+    <p class="post-desc">{{ text | safe }}</p>
+  {%- endif %}
+{%- endmacro post_summary %}
 {%- set uglyurls = config.extra.uglyurls | default(value=false) -%}
 {%- if config.extra.search_library %}{%- if config.extra.search_library == "offline" %}{% set uglyurls = true %}{% endif %}{% endif %}
 
@@ -68,7 +82,8 @@ This Template can also be used as the rendering template for Sections, eg: examp
             {%- endif %}
           {%- endif %}
           {%- for post in posts %}
-            <p><a href="{{ post.permalink | safe }}{%- if uglyurls %}index.html{%- endif %}">{{ post.title }}</a>{%- if not hide_section_dates %} - <time datetime="{{ post.date }}">{{ post.date | date(format="%F") }}</time>{%- endif %}</p>
+            <p class="post-title"><a href="{{ post.permalink | safe }}{%- if uglyurls %}index.html{%- endif %}">{{ post.title }}</a>{%- if not hide_section_dates %} - <time datetime="{{ post.date }}">{{ post.date | date(format="%F") }}</time>{%- endif %}</p>
+            {{- self::post_summary(post=post) }}
           {%- endfor %}
         {%- endfor %}
       {%- else %}
@@ -84,7 +99,8 @@ This Template can also be used as the rendering template for Sections, eg: examp
               {%- endif %}
             {%- endif %}
             {%- for post in posts %}
-              <p><a href="{{ post.permalink | safe }}{%- if uglyurls %}index.html{%- endif %}">{{ post.title }}</a>{%- if not hide_section_dates %} - <time datetime="{{ post.date }}">{{ post.date | date(format="%F") }}</time>{%- endif %}</p>
+              <p class="post-title"><a href="{{ post.permalink | safe }}{%- if uglyurls %}index.html{%- endif %}">{{ post.title }}</a>{%- if not hide_section_dates %} - <time datetime="{{ post.date }}">{{ post.date | date(format="%F") }}</time>{%- endif %}</p>
+              {{- self::post_summary(post=post) }}
             {%- endfor %}
           </div>
         {%- endfor %}

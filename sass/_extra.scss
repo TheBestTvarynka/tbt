@@ -93,3 +93,14 @@
   width: 50%;
   height: auto;
 }
+
+/* Posts archive page (templates/posts.html): muted description under each title */
+.post-title {
+  margin-bottom: 0;
+}
+
+.post-desc {
+  margin-top: 0.1rem;
+  font-size: 0.85em;
+  opacity: 0.7;
+}
