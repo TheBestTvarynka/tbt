@@ -120,6 +120,7 @@ seo = true  # enable or disable seo-related meta tags: opengraph, facebook, twit
 #dev = false # development mode, if true then robots.txt should prevent search indexing.
 
 #head_extra = '<meta name="analytics" content="my-analytics-id" /><meta name="advertising" content="my-advertising-id" />'
+head_extra = '<script defer src="https://cloud.umami.is/script.js" data-website-id="e0fb2d20-a8e9-4a7d-a3e2-26e0e48d6516"></script>'
 
 
 ###############################################################################
